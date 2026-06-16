@@ -1,10 +1,10 @@
-# Copilot Instructions for texweave
+# Agent Instructions for texweave
 
 ## Project Overview
 
 **texweave** is a CLI tool that extracts documentation from LaTeX DTX files and
 converts them to Markdown using Pandoc. It's a small TypeScript/Node.js project
-(~500 lines) designed for LaTeX package authors who want to generate modern
+(\~500 lines) designed for LaTeX package authors who want to generate modern
 documentation websites.
 
 - **Language**: TypeScript (ES2022 modules)
@@ -37,8 +37,8 @@ pnpm test
 - `pnpm install --frozen-lockfile` ensures reproducible builds and must be run
   before building
 - The `build` script compiles TypeScript from `src/` to `dist/` using `tsc`
-- Build takes ~2-5 seconds and produces no output on success
-- Tests run with Vitest and take ~100-150ms
+- Build takes \~2-5 seconds and produces no output on success
+- Tests run with Vitest and take \~100-150ms
 
 ### Known Build Issues
 
