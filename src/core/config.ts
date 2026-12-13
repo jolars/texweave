@@ -9,7 +9,7 @@ const ConfigSchema = z.object({
   sourceRepo: z.string().optional(),
   sourceDir: z.string().default("src"),
   filter: z.string().optional(),
-  titles: z.record(z.string()).optional(),
+  titles: z.record(z.string(), z.string()).optional(),
 });
 
 export type Config = z.infer<typeof ConfigSchema>;
