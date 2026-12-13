@@ -1,0 +1,7 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jolars/versionary/main/schemas/config.json",
+  "version": 1,
+  "release-type": "node",
+  "review-mode": "pr",
+  "bootstrap-sha": "f626fee200905656617c7dd4c92fd4ad3ef74e54",
+}

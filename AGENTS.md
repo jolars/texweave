@@ -195,9 +195,11 @@ The project has 3 workflows in `.github/workflows/`:
 
 Generates code coverage and uploads to Codecov. Requires `CODECOV_TOKEN` secret.
 
-### 3. release.yml (Manual trigger only)
+### 3. release.yml (Runs when a GitHub release is published)
 
-Runs semantic-release to publish to npm. Requires `RELEASE_TOKEN` secret.
+After tests pass on `main`, Versionary uses `RELEASE_TOKEN` to prepare a release
+PR or publish the GitHub release for a merged release PR. The release workflow
+then publishes the tagged package to npm using trusted publishing.
 
 ## CLI Usage
 

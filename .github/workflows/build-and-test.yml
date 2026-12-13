@@ -34,3 +34,23 @@ jobs:
       - name: Check formatting
         run: pnpm exec prettier --check "src/**/*.ts"
         if: matrix.os == 'ubuntu-latest' && matrix.node == 24
+
+  versionary:
+    name: Versionary
+    if: >-
+      github.ref == 'refs/heads/main' && (github.event_name == 'push' ||
+      github.event_name == 'workflow_dispatch')
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+          token: ${{ secrets.RELEASE_TOKEN || github.token }}
+      - uses: jolars/versionary@v1
+        with:
+          token: ${{ secrets.RELEASE_TOKEN }}
