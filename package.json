@@ -1,6 +1,6 @@
 {
   "name": "texweave",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "description": "Weave modern documentation from LaTeX packages",
   "main": "dist/index.js",
