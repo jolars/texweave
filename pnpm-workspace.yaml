@@ -2,5 +2,5 @@ allowBuilds:
   esbuild: false
 
 overrides:
-  "glob>minimatch": 11.0.18
+  "glob>minimatch": 11.0.19
   vite: ^8.0.0
