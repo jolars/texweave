@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.1](https://github.com/jolars/texweave/compare/v0.2.0...v0.2.1) (2026-12-26)
+
+### Bug Fixes
+
+- **deps:** update dependency glob to v15 (#43) ([`120048d`](https://github.com/jolars/texweave/commit/120048de2137deb1703a7b6b6dfdab85781e6fc2))
+- **deps:** update dependency commander to v15 (#42) ([`b498a9b`](https://github.com/jolars/texweave/commit/b498a9b8ba4bffc2b02510ea17f18f765d174f50))
+- **deps:** update dependency chalk to v6 (#41) ([`dfd7e7a`](https://github.com/jolars/texweave/commit/dfd7e7aeb1a1090bd3a97ad9d78133e307644d70))
+- **deps:** patch Vite and its dependency tree ([`0d856b2`](https://github.com/jolars/texweave/commit/0d856b2522fdd35794b7f2817493ebb9025e436f))
+
 ## [0.2.0](https://github.com/jolars/texweave/compare/v0.1.0...v0.2.0) (2026-12-14)
 
 ### Features
