@@ -20,7 +20,7 @@ importers:
         version: 15.1.0
       glob:
         specifier: ^15.0.0
-        version: 15.0.16
+        version: 15.0.17
       yaml:
         specifier: ^2.3.4
         version: 2.9.1
@@ -414,8 +414,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  glob@15.0.16:
-    resolution: {integrity: sha512-+3WQYWXYbqfr0veqoOS5ll0bdV6FFGNG+b6uIyhQJvgt4h2z0bhuvwtO3G5TwlmTdNN2whINgJEr2cgqFkSSYw==}
+  glob@15.0.17:
+    resolution: {integrity: sha512-ZClFXPgIQl/n2mIs2fLmWdbzqW73zXTxz3woo0+UkRHC+eN3HqP/y52rWgDtjjXdTJr/lG8gbExvZBAQKWvLHw==}
     engines: {node: 20 || >=22}
 
   js-tokens@10.0.2:
@@ -899,7 +899,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  glob@15.0.16:
+  glob@15.0.17:
     dependencies:
       minimatch: 11.0.28
       path-scurry: 4.1.6
